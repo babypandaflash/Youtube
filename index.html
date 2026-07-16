@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tonton Video Saya</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0f0f0f;
+color:#fff;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+
+.player{
+position:relative;
+width:100%;
+padding-bottom:56.25%;
+border-radius:15px;
+overflow:hidden;
+background:#000;
+box-shadow:0 0 20px rgba(255,0,0,.3);
+}
+
+.player iframe{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+border:0;
+}
+
+.title{
+font-size:28px;
+font-weight:bold;
+margin-top:20px;
+}
+
+.channel{
+color:#bbb;
+margin-top:8px;
+margin-bottom:20px;
+}
+
+.buttons{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-bottom:20px;
+}
+
+.buttons button{
+flex:1;
+min-width:140px;
+padding:14px;
+border:none;
+border-radius:40px;
+background:#ff0000;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+.buttons button:hover{
+background:#d40000;
+}
+
+.desc{
+background:#1d1d1d;
+padding:20px;
+border-radius:12px;
+line-height:1.6;
+}
+
+.footer{
+text-align:center;
+color:#777;
+margin-top:30px;
+font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="player">
+<iframe
+src="https://www.youtube.com/embed/jTTv7dBXvGc"
+title="YouTube Video"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+allowfullscreen>
+</iframe>
+</div>
+
+<div class="title">
+🔥 Gameplay Mobile Legends Terbaru
+</div>
+
+<div class="channel">
+Channel: Vanssskie
+</div>
+
+<div class="buttons">
+
+<button onclick="window.open('https://youtu.be/jTTv7dBXvGc','_blank')">
+👍 Like
+</button>
+
+<button onclick="window.open('https://youtu.be/jTTv7dBXvGc','_blank')">
+💬 Comment
+</button>
+
+<button onclick="window.open('https://youtu.be/jTTv7dBXvGc','_blank')">
+📤 Share
+</button>
+
+<button onclick="window.open('https://youtube.com/@Vanssskie','_blank')">
+🔔 Subscribe
+</button>
+
+</div>
+
+<div class="desc">
+<h2>Deskripsi</h2>
+<br>
+Terima kasih sudah menonton gameplay terbaru saya.
+<br><br>
+Jangan lupa tekan tombol Like, tinggalkan Comment, Share ke teman-teman, dan Subscribe agar tidak ketinggalan video Mobile Legends berikutnya.
+</div>
+
+<div class="footer">
+© 2026 Vanssskie
+</div>
+
+</div>
+
+</body>
+</html>
